@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "203974254612",
+    "project_id": "expiry-keeper-a53e7",
+    "storage_bucket": "expiry-keeper-a53e7.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:203974254612:android:8e19f9dd7f439ee533c701",
+        "android_client_info": {
+          "package_name": "com.example.expiry_keeper"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyChGebNa-_fLirihmBqsmn76Jvo8jK1S0A"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
